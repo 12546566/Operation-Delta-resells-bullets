@@ -16,4 +16,5 @@ dependencies = [
     "pyautogui==0.9.54",
     "pygetwindow>=0.0.9",
     "pytesseract>=0.3.13",
+    "pydantic>=2.0.0",
 ]
